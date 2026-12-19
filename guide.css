@@ -26,3 +26,5 @@
 .guide summary small{display:block;font-size:14px;color:#526d80;font-weight:500}
 .sources{padding:18px;background:#f4f9fc;border-radius:12px;font-size:14px}
 @media(max-width:700px){.feature{display:flex;flex-direction:column-reverse;gap:14px}.choices{gap:6px}.choices a{flex-direction:column;gap:3px;font-size:14px}.choices img{width:56px}.choices a:after{display:none}.guide summary{font-size:16px}.guide p{font-size:15px}.topic h2{font-size:21px}.guide figure{max-width:440px}}
+.guide summary>strong{display:block;flex:1 1 auto;min-width:0;overflow-wrap:anywhere;line-height:1.6}
+.guide summary small{margin-top:3px}
