@@ -21,3 +21,7 @@
 .doctor-photo{background:#f6f9f4;align-items:center}
 .doctor-photo img{height:310px;max-height:none;width:100%;object-fit:cover;object-position:center top}
 @media(max-width:760px){.doctor-photo img{height:auto;max-height:none;object-fit:contain;object-position:center}}
+
+/* Supplied transparent, full-color medical illustrations. */
+.care-card .care-illustration{width:148px;height:148px;max-width:100%;object-fit:contain;margin:0 auto 9px}
+@media(max-width:760px){.care-card .care-illustration{width:clamp(72px,23vw,112px);height:auto;aspect-ratio:1;margin-bottom:7px}}
