@@ -28,3 +28,9 @@
 @media(max-width:700px){.feature{display:flex;flex-direction:column-reverse;gap:14px}.choices{gap:6px}.choices a{flex-direction:column;gap:3px;font-size:14px}.choices img{width:56px}.choices a:after{display:none}.guide summary{font-size:16px}.guide p{font-size:15px}.topic h2{font-size:21px}.guide figure{max-width:440px}}
 .guide summary>strong{display:block;flex:1 1 auto;min-width:0;overflow-wrap:anywhere;line-height:1.6}
 .guide summary small{margin-top:3px}
+.choices a[href$=".html"]:after{content:"→"}
+.choices a[aria-current]{background:#dff6f5;border-color:#168f98;color:#065f69}
+.choices a[aria-current]:after{content:"✓"}
+.consult{margin-bottom:30px}
+.nail-info{display:grid;grid-template-columns:minmax(140px,32%) 1fr;align-items:center;gap:24px;padding:0 8px 20px}
+@media(max-width:600px){.nail-info{display:flex;flex-direction:column-reverse;gap:4px}.nail-info figure{max-width:240px}}
